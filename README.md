@@ -20,6 +20,7 @@ Languages/English/Keyed/VirtualPad.xml
 测试要点
 - 按住拉近/拉远：顺滑、松开即停
 - 装了 Camera+ 时：能缩放到它允许的更远处/更近处，不被截断
+- 
       PORT-INTEGRATION.mdTouch.KeyWheel/Inject/InputMode/LatchedKey/InnerWindowOnGUI/相机
       build.sh
       .gitignore
