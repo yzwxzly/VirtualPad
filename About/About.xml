@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Virtual Pad</name>
+  <author>virtualpad</author>
+  <packageId>samilry.virtualpad</packageId>
+  <modVersion>1.0.0</modVersion>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <description>RimWorld 安卓移植版（port17 / 1.7.5005）的虚拟手柄与鼠标。
+
+顶部中间的按钮：TOUCH / MOUSE 切换鼠标模式，WAIT / ERR 为加载状态，编辑布局时显示 DONE；大小、宽高、透明度都可调。
+
+鼠标模式
+- 滑动屏幕移动准星，轻点 = 左键（可关）；双击并按住 = 按住左键拖动（拖滚动条）
+- 按住 LMB 后同指滑动 = 按住左键拖动（框选、大面积命令）
+- RMB = 右键；摇杆 = 平移视角，可与滑屏同时使用
+- 双指捏合缩放，方向可切换；摇杆支持格数/比例两种移动方式，可分别调速
+
+控件
+- 可添加：按键、鼠标左右键、缩放（拉近/拉远）、摇杆，自由摆放
+- 按键支持任意 KeyCode、轻点/按住、自定义显示文字
+- 外观：方形 / 圆形 / 圆角 / 多边形（3~8 角，可旋转）
+- 宽高独立调整、6+2 种预设色、自定义 RGB + 透明度
+- 边框：开关、粗细、颜色
+- 摇杆底盘与摇杆头可分别设置形状与颜色
+- 每个控件可“恢复默认”回到创建时的完整状态
+
+界面
+- 设置分「速度 / 控件 / 布局」三页，全部使用滑条 + −/+ + 数字框
+- 编辑布局：自动关闭窗口并暂停游戏，支持拖动、对齐吸附，点 DONE 保存
+- 控件在游戏窗口内也会绘制（实验），偏移可在布局页校准
+- 全局字体颜色：8 种预设或自定义 RGB + 透明度
+
+只在该 Android 移植版上生效。</description>
+  <loadAfter>
+    <li>ludeon.rimworld</li>
+  </loadAfter>
+</ModMetaData>

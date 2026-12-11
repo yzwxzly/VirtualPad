@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VPSens>鼠标灵敏度</VPSens>
+  <VPPan>比例速度（倍率）</VPPan>
+  <VPShift>Shift 加速倍率</VPShift>
+  <VPZoom>缩放速度（M4 生效）</VPZoom>
+  <VPReset>恢复默认速度</VPReset>
+  <VPResetLayout>重置布局</VPResetLayout>
+  <VPEdit>编辑布局</VPEdit>
+  <VPEndEdit>结束编辑</VPEndEdit>
+  <VPAlign>编辑时自动对齐</VPAlign>
+  <VPSnapCenter>中心对齐</VPSnapCenter>
+  <VPSnapEdges>边缘对齐（上/下/左/右边缘）</VPSnapEdges>
+  <VPAlignDist>对齐距离</VPAlignDist>
+  <VPProfiles>布局配置</VPProfiles>
+  <VPProfileName>名称</VPProfileName>
+  <VPSaveLayout>保存当前布局</VPSaveLayout>
+  <VPLoad>读取</VPLoad>
+  <VPDelete>删除</VPDelete>
+  <VPNameExists>这个名字已经存在，请换一个名字</VPNameExists>
+  <VPEditHint>拖动控件移动；靠近其他控件会自动对齐；点 DONE 保存</VPEditHint>
+  <VPNote>滑条粗调，− / + 和右侧数字框精调。开着 Shift（移植层开关或硬件键盘）时摇杆平移按倍率加速。</VPNote>
+  <VPJoyRound>圆形摇杆</VPJoyRound>
+
+  <VPTabSpeed>速度</VPTabSpeed>
+  <VPTabCtrl>控件</VPTabCtrl>
+  <VPTabLayout>布局</VPTabLayout>
+
+  <VPControls>控件列表（点选后编辑）</VPControls>
+  <VPAddKey>添加按键</VPAddKey>
+  <VPName>显示文字</VPName>
+  <VPControlSize>大小</VPControlSize>
+  <VPKey>按键</VPKey>
+  <VPChangeKey>改键</VPChangeKey>
+  <VPKeyApply>应用</VPKeyApply>
+  <VPKeyInvalid>键名无效，例如 Escape、Tab、F1、Alpha1</VPKeyInvalid>
+  <VPTapKey>轻点（按一下，适合 Esc）</VPTapKey>
+  <VPRestore>恢复默认</VPRestore>
+  <VPRemove>删除控件</VPRemove>
+  <VPKindStick>摇杆</VPKindStick>
+  <VPKindMouseL>鼠标左键</VPKindMouseL>
+  <VPKindMouseR>鼠标右键</VPKindMouseR>
+  <VPKindKey>按键</VPKindKey>
+  <VPStickLocked>摇杆不能删除</VPStickLocked>
+  <VPChipSize>状态按钮大小</VPChipSize>
+  <VPKindZoomIn>拉近镜头</VPKindZoomIn>
+  <VPKindZoomOut>拉远镜头</VPKindZoomOut>
+  <VPPresets>按键预设</VPPresets>
+  <VPPresetLoaded>已载入</VPPresetLoaded>
+  <VPLayoutSaved>布局已保存</VPLayoutSaved>
+  <VPPostClassic>云游·默认键位</VPPostClassic>
+  <VPPostCustom>云游·自定义键位</VPPostCustom>
+  <VPTapClick>点击屏幕 = 左键</VPTapClick>
+  <VPFieldX>位置 X（0–1）</VPFieldX>
+  <VPFieldY>位置 Y（0–1）</VPFieldY>
+  <VPWinDraw>在窗口内绘制（实验）</VPWinDraw>
+  <VPCalX>窗口内校准 X</VPCalX>
+  <VPCalY>窗口内校准 Y</VPCalY>
+  <VPPinch>双指缩放</VPPinch>
+  <VPPinchPhoto>方向与看图一致（张开=放大）</VPPinchPhoto>
+  <VPPinchScroll>双指滚动（长列表用）</VPPinchScroll>
+  <VPScrollSens>滚动灵敏度</VPScrollSens>
+  <VPPanMode>摇杆移动方式</VPPanMode>
+  <VPPanMode0>全部格数移动</VPPanMode0>
+  <VPPanMode1>格数（Shift 比例）</VPPanMode1>
+  <VPPanMode2>比例（Shift 格数）</VPPanMode2>
+  <VPPanMode3>全部比例移动</VPPanMode3>
+  <VPPanCells>格数速度（格/秒）</VPPanCells>
+  <VPWorldProp>世界地图按比例移动</VPWorldProp>
+  <VPStyle>外观</VPStyle>
+  <VPStyle0>方形</VPStyle0>
+  <VPStyle1>圆形</VPStyle1>
+  <VPStyle2>圆角</VPStyle2>
+  <VPTint>颜色</VPTint>
+  <VPTint0>蓝</VPTint0>
+  <VPTint1>绿</VPTint1>
+  <VPTint2>灰</VPTint2>
+  <VPTint3>橙</VPTint3>
+  <VPTint4>红</VPTint4>
+  <VPTint5>紫</VPTint5>
+  <VPWidth>宽度</VPWidth>
+  <VPHeight>高度</VPHeight>
+  <VPCustomColor>自定义颜色</VPCustomColor>
+  <VPRed>红</VPRed>
+  <VPGreen>绿</VPGreen>
+  <VPBlue>蓝</VPBlue>
+  <VPAlpha>透明度</VPAlpha>
+  <VPStyle3>多边形</VPStyle3>
+  <VPSides>角数</VPSides>
+  <VPKnobColor>摇杆头颜色</VPKnobColor>
+  <VPKnobCustom>摇杆头自定义颜色</VPKnobCustom>
+  <VPTint6>白</VPTint6>
+  <VPBorder>边框</VPBorder>
+  <VPBorderW>边框粗细</VPBorderW>
+  <VPRotation>旋转角度</VPRotation>
+  <VPChipW>状态按钮宽</VPChipW>
+  <VPChipH>状态按钮高</VPChipH>
+  <VPChipAlpha>状态按钮透明度</VPChipAlpha>
+  <VPTextColor>字体颜色</VPTextColor>
+  <VPTextCustom>自定义字体颜色</VPTextCustom>
+  <VPTint7>黑</VPTint7>
+</LanguageData>

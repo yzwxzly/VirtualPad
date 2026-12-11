@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VPSens>Sensitivity</VPSens>
+  <VPPan>Proportional speed (multiplier)</VPPan>
+  <VPShift>Shift boost</VPShift>
+  <VPZoom>Zoom speed (M4)</VPZoom>
+  <VPReset>Reset speeds</VPReset>
+  <VPResetLayout>Reset layout</VPResetLayout>
+  <VPEdit>Edit layout</VPEdit>
+  <VPEndEdit>End editing</VPEndEdit>
+  <VPAlign>Snap while editing</VPAlign>
+  <VPSnapCenter>Snap centers</VPSnapCenter>
+  <VPSnapEdges>Snap edges (top/bottom/left/right)</VPSnapEdges>
+  <VPAlignDist>Snap distance</VPAlignDist>
+  <VPProfiles>Layout profiles</VPProfiles>
+  <VPProfileName>Name</VPProfileName>
+  <VPSaveLayout>Save current layout</VPSaveLayout>
+  <VPLoad>Load</VPLoad>
+  <VPDelete>Delete</VPDelete>
+  <VPNameExists>Name already exists, choose another</VPNameExists>
+  <VPEditHint>Drag a control to move it; it snaps to nearby controls; tap DONE to save</VPEditHint>
+  <VPNote>Slider for coarse tuning, - / + and the number field for fine tuning. While Shift is on (port latch or hardware keyboard) the joystick pans faster.</VPNote>
+  <VPJoyRound>Round joystick</VPJoyRound>
+
+  <VPTabSpeed>Speeds</VPTabSpeed>
+  <VPTabCtrl>Controls</VPTabCtrl>
+  <VPTabLayout>Layout</VPTabLayout>
+
+  <VPControls>Controls (tap one to edit)</VPControls>
+  <VPAddKey>Add key</VPAddKey>
+  <VPName>Text</VPName>
+  <VPControlSize>Size</VPControlSize>
+  <VPKey>Key</VPKey>
+  <VPChangeKey>Change</VPChangeKey>
+  <VPKeyApply>Apply</VPKeyApply>
+  <VPKeyInvalid>Unknown key name, e.g. Escape, Tab, F1, Alpha1</VPKeyInvalid>
+  <VPTapKey>Tap (press once, good for Esc)</VPTapKey>
+  <VPRestore>Restore default</VPRestore>
+  <VPRemove>Delete control</VPRemove>
+  <VPKindStick>Joystick</VPKindStick>
+  <VPKindMouseL>Left mouse</VPKindMouseL>
+  <VPKindMouseR>Right mouse</VPKindMouseR>
+  <VPKindKey>Key</VPKindKey>
+  <VPStickLocked>The joystick cannot be deleted</VPStickLocked>
+  <VPChipSize>Status chip size</VPChipSize>
+  <VPKindZoomIn>Zoom in</VPKindZoomIn>
+  <VPKindZoomOut>Zoom out</VPKindZoomOut>
+  <VPPresets>Key presets</VPPresets>
+  <VPPresetLoaded>Loaded</VPPresetLoaded>
+  <VPLayoutSaved>Layout saved</VPLayoutSaved>
+  <VPPostClassic>Cloud pad: default</VPPostClassic>
+  <VPPostCustom>Cloud pad: custom</VPPostCustom>
+  <VPTapClick>Tap screen = left click</VPTapClick>
+  <VPFieldX>Position X (0-1)</VPFieldX>
+  <VPFieldY>Position Y (0-1)</VPFieldY>
+  <VPWinDraw>Draw inside windows (experimental)</VPWinDraw>
+  <VPCalX>In-window offset X</VPCalX>
+  <VPCalY>In-window offset Y</VPCalY>
+  <VPPinch>Pinch to zoom</VPPinch>
+  <VPPinchPhoto>Photo direction (spread = zoom in)</VPPinchPhoto>
+  <VPPinchScroll>Two-finger scroll (lists)</VPPinchScroll>
+  <VPScrollSens>Scroll sensitivity</VPScrollSens>
+  <VPPanMode>Movement mode</VPPanMode>
+  <VPPanMode0>All: cells</VPPanMode0>
+  <VPPanMode1>Cells (Shift: proportional)</VPPanMode1>
+  <VPPanMode2>Proportional (Shift: cells)</VPPanMode2>
+  <VPPanMode3>All: proportional</VPPanMode3>
+  <VPPanCells>Cell speed (cells/s)</VPPanCells>
+  <VPWorldProp>Proportional movement on the world map</VPWorldProp>
+  <VPStyle>Shape</VPStyle>
+  <VPStyle0>Square</VPStyle0>
+  <VPStyle1>Circle</VPStyle1>
+  <VPStyle2>Rounded</VPStyle2>
+  <VPTint>Color</VPTint>
+  <VPTint0>Blue</VPTint0>
+  <VPTint1>Green</VPTint1>
+  <VPTint2>Grey</VPTint2>
+  <VPTint3>Orange</VPTint3>
+  <VPTint4>Red</VPTint4>
+  <VPTint5>Purple</VPTint5>
+  <VPWidth>Width</VPWidth>
+  <VPHeight>Height</VPHeight>
+  <VPCustomColor>Custom color</VPCustomColor>
+  <VPRed>Red</VPRed>
+  <VPGreen>Green</VPGreen>
+  <VPBlue>Blue</VPBlue>
+  <VPAlpha>Opacity</VPAlpha>
+  <VPStyle3>Polygon</VPStyle3>
+  <VPSides>Corners</VPSides>
+  <VPKnobColor>Knob color</VPKnobColor>
+  <VPKnobCustom>Custom knob color</VPKnobCustom>
+  <VPTint6>White</VPTint6>
+  <VPBorder>Outline</VPBorder>
+  <VPBorderW>Outline width</VPBorderW>
+  <VPRotation>Rotation</VPRotation>
+  <VPChipW>Chip width</VPChipW>
+  <VPChipH>Chip height</VPChipH>
+  <VPChipAlpha>Chip opacity</VPChipAlpha>
+  <VPTextColor>Label color</VPTextColor>
+  <VPTextCustom>Custom label color</VPTextCustom>
+  <VPTint7>Black</VPTint7>
+</LanguageData>
