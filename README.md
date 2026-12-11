@@ -1,28 +1,58 @@
 # Virtual Pad
 
-RimWorld Android port (port17, game 1.7.5005) virtual gamepad and mouse.
+RimWorld 安卓移植版（port17 / 游戏 1.7.5005）的虚拟手柄与鼠标。
+无需外接设备，直接在屏幕上获得鼠标、按键、摇杆和相机操作的完整手感。
 
-## Install
-1. Download `VirtualPad_1.0.0.zip`
-2. In game: Options → Mods → "Import mods..." → pick the zip
-3. Enable the mod and restart the game
+> 只在该 Android 移植版上生效，桌面版 RimWorld 用不了。
 
-## Features
-- TOUCH / MOUSE mode with a trackpad cursor, tap = left click, double-tap-hold = left drag
-- On-screen buttons: keys (any KeyCode), LMB/RMB, zoom in/out, joystick
-- Appearance per control: square / circle / rounded / polygon (3–8 corners, rotatable),
-  independent width/height, 8 presets or custom RGB + opacity, outline colour/width
-- Joystick base and knob have separate shapes and colours
-- Smooth zoom (buttons + two-finger pinch, direction selectable)
-- Layout editing: auto-closes windows, pauses the game, snapping, named layouts
-- Grid vs proportional panning, separate speeds, Shift modifiers
-- Global label colour, status chip size/opacity
+## 安装
 
-## Notes
-- Only works with this Android port; not with the desktop game.
-- The pad is drawn above game windows (experimental) and inside them; use
-  "In-window offset X/Y" in the Layout tab if it is slightly off on your device.
-- Not affiliated with Ludeon Studios. RimWorld is a trademark of Ludeon Studios.
+1. 下载 `VirtualPad_1.0.0.zip`（见 Releases）
+2. 游戏内：选项 → 模组 → **Import mods...** → 选择该 zip
+3. 启用模组，**重启游戏进程**
+4. 进入游戏后，屏幕顶部会出现 `TOUCH / MOUSE` 按钮，点一下切到鼠标模式
 
-## License
-MIT
+升级带 DLL 的版本后必须重启游戏，否则还是旧程序集。
+
+## 快速上手
+
+- **鼠标模式**：滑动屏幕移动准星，轻点 = 左键
+- **双击并按住**：直接进入左键拖动（拖滚动条、框选）
+- **LMB / RMB 按钮**：按住可拖动，适合大面积命令
+- **摇杆**：平移相机；Shift 开启时按倍率加速
+- **编辑布局**：设置 → 布局 → 编辑布局，会自动关窗口并暂停游戏，拖完点 DONE
+
+## 功能
+
+- 控件可自由添加：按键（任意 KeyCode）、鼠标左右键、缩放（拉近/拉远）、摇杆
+- 外观：方形 / 圆形 / 圆角 / 多边形（3~8 角，可旋转）、宽高独立、8 种预设色或自定义 RGB + 透明度、边框颜色与粗细
+- 摇杆底盘与摇杆头可分别设置形状和颜色
+- 缩放：按键平滑缩放、双指捏合（方向可选、可关）
+- 移动：格数与比例两种方式，可分别调速，Shift 可切换
+- 布局：命名保存/读取、对齐吸附、每个控件可恢复创建时状态
+- 全局字体颜色、状态按钮大小/宽高/透明度
+- 完整中英文文案
+
+## 已知问题
+
+- 选项 / 模组设置界面里不绘制控件（避免挡住设置），其余窗口会画在窗口之上
+- 个别设备上窗口内控件会有几像素偏移，可在「布局 → 窗口内校准 X/Y」自行对齐
+- 世界地图摇杆只做平移与缩放，不做世界地图快速跳转
+- 依赖移植层接口，详见 [PORT-INTEGRATION.md](PORT-INTEGRATION.md)；移植层大改后本模组需要同步
+
+## 构建
+
+需要 Mono 编译器、.NET 10 引用程序集、对应版本的 RimWorld 引用和移植层的 `0Harmony.dll`。
+
+```bash
+# 参考 build.sh 里的路径，按自己的目录改
+sh build.sh
+```
+
+产物在 `dist/VirtualPad_<版本>.zip`。
+
+## 许可与致谢
+
+- MIT License
+- 与 Ludeon Studios 无关；RimWorld 是 Ludeon Studios 的商标
+- 开发过程：需求与测试由仓库作者完成，代码实现与调试借助 DeepSeek 协作完成
