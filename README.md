@@ -5,6 +5,12 @@ RimWorld 安卓移植版（port17 / 游戏 1.7.5005）的虚拟手柄与鼠标�
 
 > 只在该 Android 移植版上生效，桌面版 RimWorld 用不了。
 
+## 截图
+
+![虚拟手柄总览](docs/screenshots/1.jpg)
+![窗口内绘制](docs/screenshots/2.jpg)
+![设置界面](docs/screenshots/3.jpg)
+
 ## 安装
 
 1. 下载 `VirtualPad_1.0.0.zip`（见 Releases）
